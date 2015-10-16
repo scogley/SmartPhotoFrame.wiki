@@ -9,7 +9,9 @@ Ask users which ones they want most.
 * Facebook
 * Instagram
 * flickr
+* google drive
 * photobucket
 * dropbox
 * onedrive
+
 
