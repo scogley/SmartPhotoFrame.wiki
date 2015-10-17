@@ -15,3 +15,9 @@ Ask users which ones they want most.
 * onedrive
 
 
+Setup Dev Environment
+Q: Should I use Python 2 or Python 3 for my development activity?
+A: Python 3. Python 2.x is legacy, Python 3.x is the present and future of the language
+
+Install from here: https://www.python.org/downloads/
+
