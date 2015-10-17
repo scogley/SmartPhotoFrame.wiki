@@ -1,6 +1,6 @@
 Brainstorm
 * Render local .jpg to screen
-* render image from web url
+* render image from [Facebook Graph API for User Photos](https://developers.facebook.com/docs/graph-api/reference/user/photos/#publish)
 * Should the Pi contact a hosted Web API or contact the web API's (Facebook, Instagram, etc) directly?
 
 
