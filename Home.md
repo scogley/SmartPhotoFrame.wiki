@@ -21,3 +21,4 @@ A: Python 3. Python 2.x is legacy, Python 3.x is the present and future of the l
 
 Install from here: https://www.python.org/downloads/
 Python Tutorial: https://docs.python.org/3.5/tutorial/index.html
+Python Docs: https://docs.python.org/3.5/index.html
