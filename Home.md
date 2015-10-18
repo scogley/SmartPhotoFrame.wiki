@@ -25,6 +25,11 @@ Web Image Sources: Starting with Facebook first
 * From interactive terminal you can execute python like this: 
 * python -c 'print("Hello, World!")'
 
+**Example1: Get the current version of Python that is installed:**
+* >>> import sys
+* >>> print (sys.version)
+* 3.5.0 (v3.5.0:374f501f4567, Sep 13 2015, 02:16:59) [MSC v.1900 32 bit (Intel)]
+
 
 <br>
 **Additional Documentation for Python**
