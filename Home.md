@@ -10,6 +10,7 @@ Web Image Sources: Starting with Facebook first
 * [Python](https://www.python.org/downloads/) 3.x
 * [Cygwin](http://cygwin.com/) gives you easy installers for OpenSSH and Curl
 * Install the [Facebook Python SDK](http://facebook-sdk.readthedocs.org/en/latest/install.html):  python -m pip install facebook-sdk
+* Default installed into this directory: C:\Users\<myusername>\AppData\Local\Programs\Python\Python35-32\Lib\site-packages\facebook_sdk-0.4.0-py3.5.egg-info
 
 <br>
 **Additional Documentation for Python**
