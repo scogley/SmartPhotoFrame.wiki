@@ -7,7 +7,7 @@ Web Image Sources: Starting with Facebook first
 **Setup Dev Environment**
 * [How to Set Up a Python Development Environment in Windows](http://www.davidbaumgold.com/tutorials/set-up-python-windows/)
 * To effectively use Python on Windows, you need a few pieces of software:
-* [Python](https://www.python.org/downloads/) 3.x
+* [Python](https://www.python.org/ftp/python/3.4.2/python-3.4.2.amd64.msi) 3.4.2 for compatibility with Facebook SDK
 * [Cygwin](http://cygwin.com/) gives you easy installers for OpenSSH and Curl
 
 **Facebook SDK for Python**
