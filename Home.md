@@ -13,9 +13,19 @@ Web Image Sources: Starting with Facebook first
 * Default installed into this directory: C:\Users\<myusername>\AppData\Local\Programs\Python\Python35-32\Lib\site-packages\facebook_sdk-0.4.0-py3.5.egg-info
 * [Sample code for Python Facebook SDK](https://github.com/pythonforfacebook/facebook-sdk/blob/20cc61dd008fa4c1ced0d4726baaeba78d0d1f05/examples/get_posts.py)
 
+**Editing Python Scripts**
+* Use Sublime Text editor and update syntax to Python
+* You must include hashbang on first line like this: #!/usr/bin/env python
+* Save script as .py extension so it can be executed from bash or Cygwin terminal
+
 **Executing python scripts:**
 * From cygwin terminal cd to this dir: /cygdrive/c/Users/<myusername>/Documents/github/smartphotoframe
 * execute the script with this command: python ./get_posts.py
+* From interactive terminal you can execute python like this: 
+* python -c 'print("Hello, World!")'
+* To execute a Python file filename.py like this:
+* ./filename.py
+
 
 
 <br>
@@ -23,10 +33,3 @@ Web Image Sources: Starting with Facebook first
 
 * Python Tutorial: https://docs.python.org/3.5/tutorial/index.html
 * Python Docs: https://docs.python.org/3.5/index.html
-
-
-**Execution of Python scripts**
-* From interactive terminal you can execute python like this: 
-* python -c 'print("Hello, World!")'
-* To execute a Python file filename.py like this:
-* ./filename.py
