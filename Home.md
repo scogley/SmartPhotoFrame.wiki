@@ -1,6 +1,5 @@
-**Brainstorm**
-* Render local .jpg to screen
-* render image from [Facebook Graph API for User Photos](https://developers.facebook.com/docs/graph-api/reference/user/photos/#publish)
+**Milestone1**
+* Display slideshow of Photos from user's [Facebook Graph API for User Photos](https://developers.facebook.com/docs/graph-api/reference/user/photos/#publish)
 
 
 Web Image Sources: Starting with Facebook first
