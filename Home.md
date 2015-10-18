@@ -10,7 +10,9 @@ Setup Dev Environment
 
 To effectively use Python on Windows, you need a few pieces of software:
 1. [Python](https://www.python.org/downloads/)
+
 2. [Cygwin](http://cygwin.com/) Cygwin gives you easy installers for OpenSSH and Curl
+
 
 * Q: Should I use Python 2 or Python 3 for my development activity?
 * A: Python 3. Python 2.x is legacy, Python 3.x is the present and future of the language
