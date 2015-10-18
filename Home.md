@@ -9,6 +9,7 @@ Web Image Sources: Starting with Facebook first
 * To effectively use Python on Windows, you need a few pieces of software:
 * [Python](https://www.python.org/downloads/)
 * [Cygwin](http://cygwin.com/) gives you easy installers for OpenSSH and Curl
+* Install the Facebook Python SDK:  python -m pip install facebook-sdk
 * Install Python 3. Python 2.x is legacy, Python 3.x is the present and future of the language
 * Install from here: https://www.python.org/downloads/
 * Python Tutorial: https://docs.python.org/3.5/tutorial/index.html
