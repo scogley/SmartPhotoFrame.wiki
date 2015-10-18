@@ -14,7 +14,7 @@ Web Image Sources: Starting with Facebook first
 * [Sample code for Python Facebook SDK](https://github.com/pythonforfacebook/facebook-sdk/blob/20cc61dd008fa4c1ced0d4726baaeba78d0d1f05/examples/get_posts.py)
 
 **Executing python scripts:**
-* From cygwin terminal cd to this dir: /cygdrive/c/Users/Sean/Documents/github/smartphotoframe
+* From cygwin terminal cd to this dir: /cygdrive/c/Users/<myusername>/Documents/github/smartphotoframe
 * execute the script with this command: python ./get_posts.py
 
 
