@@ -23,9 +23,6 @@ Web Image Sources: Starting with Facebook first
 * execute the script with this command: python ./get_posts.py
 * From interactive terminal you can execute python like this: 
 * python -c 'print("Hello, World!")'
-* To execute a Python file filename.py like this:
-* ./filename.py
-
 
 
 <br>
