@@ -9,9 +9,8 @@ Setup Dev Environment
 [How to Set Up a Python Development Environment in Windows](http://www.davidbaumgold.com/tutorials/set-up-python-windows/)
 
 To effectively use Python on Windows, you need a few pieces of software:
-1. [Python](https://www.python.org/downloads/)
-
-2. [Cygwin](http://cygwin.com/) Cygwin gives you easy installers for OpenSSH and Curl
+[Python](https://www.python.org/downloads/)
+[Cygwin](http://cygwin.com/) gives you easy installers for OpenSSH and Curl
 
 
 * Q: Should I use Python 2 or Python 3 for my development activity?
