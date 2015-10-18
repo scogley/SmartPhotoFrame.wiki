@@ -9,10 +9,20 @@ Web Image Sources: Starting with Facebook first
 * To effectively use Python on Windows, you need a few pieces of software:
 * [Python](https://www.python.org/downloads/) 3.x
 * [Cygwin](http://cygwin.com/) gives you easy installers for OpenSSH and Curl
+
+**Facebook SDK for Python**
+* Install.rst states that **Python 3.4** is latest version supported.
+The SDK currently supports Python 2.6, 2.7, 3.3, and 3.4. The `requests`_
+package is required.
+
+We recommend using `pip`_ and `virtualenv`_ to install the SDK. Please note
+that the SDK's Python package is called **facebook-sdk**: ::
 * Get the latest Facebook-SDK version with Python 3.x support by cloning the repo: git clone https://github.com/pythonforfacebook/facebook-sdk.git
 * Official release install the [Facebook Python SDK](http://facebook-sdk.readthedocs.org/en/latest/install.html):  python -m pip install facebook-sdk
 * Default installed into this directory: C:\Users\<myusername>\AppData\Local\Programs\Python\Python35-32\Lib\site-packages\facebook_sdk-0.4.0-py3.5.egg-info
 * [Sample code for Python Facebook SDK](https://github.com/pythonforfacebook/facebook-sdk/blob/20cc61dd008fa4c1ced0d4726baaeba78d0d1f05/examples/get_posts.py)
+
+
 
 **Editing Python Scripts**
 * Use Sublime Text editor and update syntax to Python
