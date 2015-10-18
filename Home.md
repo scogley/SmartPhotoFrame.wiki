@@ -1,11 +1,11 @@
-Brainstorm
+**Brainstorm**
 * Render local .jpg to screen
 * render image from [Facebook Graph API for User Photos](https://developers.facebook.com/docs/graph-api/reference/user/photos/#publish)
 
 
 Web Image Sources: Starting with Facebook first
 
-Setup Dev Environment
+**Setup Dev Environment**
 [How to Set Up a Python Development Environment in Windows](http://www.davidbaumgold.com/tutorials/set-up-python-windows/)
 
 To effectively use Python on Windows, you need a few pieces of software:
@@ -18,3 +18,11 @@ To effectively use Python on Windows, you need a few pieces of software:
 * Install from here: https://www.python.org/downloads/
 * Python Tutorial: https://docs.python.org/3.5/tutorial/index.html
 * Python Docs: https://docs.python.org/3.5/index.html
+
+
+**Execution of Python scripts**
+* From interactive terminal you can execute python like this: 
+python -c 'print("Hello, World!")'
+
+* To execute a Python file filename.py like this:
+./filename.py
