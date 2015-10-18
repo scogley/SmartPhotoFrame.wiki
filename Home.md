@@ -21,8 +21,8 @@ To effectively use Python on Windows, you need a few pieces of software:
 
 
 **Execution of Python scripts**
-1. From interactive terminal you can execute python like this: 
+*From interactive terminal you can execute python like this: 
 *python -c 'print("Hello, World!")'
 
-2. To execute a Python file filename.py like this:
+*To execute a Python file filename.py like this:
 *./filename.py
