@@ -13,38 +13,7 @@
 * Get the latest Facebook-SDK version with Python 3.x support by cloning the repo: git clone https://github.com/pythonforfacebook/facebook-sdk.git
 * Install.rst states that **Python 3.4** is latest version supported.
 
-============
-Installation
-============
 
-The SDK currently supports Python 2.6, 2.7, 3.3, and 3.4. The `requests`_
-package is required.
-
-We recommend using `pip`_ and `virtualenv`_ to install the SDK. Please note
-that the SDK's Python package is called **facebook-sdk**: ::
-
-Installing from Git
-===================
-
-For the newest features, you should install the SDK directly from Git.
-
-.. code-block::
-
-    virtualenv facebookenv
-    source facebookenv/bin/activate
-    pip install -e git+https://github.com/pythonforfacebook/facebook-sdk.git#egg=facebook-sdk
-
-Installing a Released Version
-=============================
-
-If your application requires maximum stability, you will want to use a version
-of the SDK that has been officially released.
-
-.. code-block::
-
-    virtualenv facebookenv
-    source facebookenv/bin/activate
-    pip install facebook-sdk
 
 .. _requests: https://pypi.python.org/pypi/requests
 .. _pip: http://www.pip-installer.org/
@@ -57,6 +26,11 @@ of the SDK that has been officially released.
 **Install Requests**
 * $ python -m pip install requests
 
+**Install Virtualenv**
+* $ python -m pip install virtualenv
+
+
+**Sample Facebook SDK Code**
 
 * [Sample code for Python Facebook SDK](https://github.com/pythonforfacebook/facebook-sdk/blob/20cc61dd008fa4c1ced0d4726baaeba78d0d1f05/examples/get_posts.py)
 
