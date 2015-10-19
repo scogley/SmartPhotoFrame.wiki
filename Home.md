@@ -53,9 +53,9 @@ of the SDK that has been officially released.
 **Install Facebook SDK using PIP**
 * Official release install the [Facebook Python SDK](http://facebook-sdk.readthedocs.org/en/latest/install.html):  **python -m pip install facebook-sdk**
 * Default installed into this directory: "C:\Python34\Lib\site-packages\facebook.py"
-**Install Requests**
-*** $ python -m pip install requests**
 
+**Install Requests**
+* $ python -m pip install requests
 
 
 * [Sample code for Python Facebook SDK](https://github.com/pythonforfacebook/facebook-sdk/blob/20cc61dd008fa4c1ced0d4726baaeba78d0d1f05/examples/get_posts.py)
