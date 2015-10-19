@@ -64,6 +64,8 @@ of the SDK that has been officially released.
 **Executing python scripts:**
 Make sure Python is in your path. For Python 3.4 you would enter the following:
 * $ echo "PATH=\$PATH:/cygdrive/c/Python34" >> .bash_profile
+* source .bash_profile
+* which python (should return /cygdrive/c/Python34/python)
 * From cygwin terminal cd to this dir: /cygdrive/c/Users/<myusername>/Documents/github/smartphotoframe
 * execute the script with this command: python ./get_posts.py
 * From interactive terminal you can execute python like this: 
