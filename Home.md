@@ -2,7 +2,7 @@
 * Display slideshow of Photos from user's [Facebook Graph API for User Photos](https://developers.facebook.com/docs/graph-api/reference/user/photos/#publish)
 
 
-Web Image Sources: Starting with Facebook first
+
 
 **Setup Dev Environment**
 * [How to Set Up a Python Development Environment in Windows](http://www.davidbaumgold.com/tutorials/set-up-python-windows/)
