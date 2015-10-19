@@ -19,9 +19,13 @@
 .. _pip: http://www.pip-installer.org/
 .. _virtualenv: http://www.virtualenv.org/
 
-
+**KNOWN GOOD SETUP**
 **Install Facebook SDK using Git**
+* CD cygdrive/c/python34/lib/site-packages
+* $ python virtualenv.py facebookenv
+* source facebookenv/bin/activate  (not sure if this works)
 * python -m pip install -e git+https://github.com/pythonforfacebook/facebook-sdk.git#egg=facebook-sdk
+
 
 **Install Facebook SDK using PIP**
 * Official release install the [Facebook Python SDK](http://facebook-sdk.readthedocs.org/en/latest/install.html):  **python -m pip install facebook-sdk**
