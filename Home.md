@@ -68,7 +68,7 @@ of the SDK that has been officially released.
 * python -c 'print("Hello, World!")'
 
 **Example1: Get the current version of Python that is installed:**
-Enter the following from IDLE prompt. note that it returns v3.5 which is NOT compatible with Facebook SDK
+* Enter the following from IDLE prompt. note that it returns v3.5 which is NOT compatible with Facebook SDK
 * >>> import sys
 * >>> print (sys.version)
 * 3.5.0 (v3.5.0:374f501f4567, Sep 13 2015, 02:16:59) [MSC v.1900 32 bit (Intel)]
