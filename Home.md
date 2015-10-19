@@ -26,24 +26,8 @@
 * source facebookenv/bin/activate  (not sure if this works)
 * python -m pip install -e git+https://github.com/pythonforfacebook/facebook-sdk.git#egg=facebook-sdk
 
-
-**Install Facebook SDK using PIP**
-* Official release install the [Facebook Python SDK](http://facebook-sdk.readthedocs.org/en/latest/install.html):  **python -m pip install facebook-sdk**
-* Default installed into this directory: "C:\Python34\Lib\site-packages\facebook.py"
-
-**Install Requests using PIP**
-* $ python -m pip install requests
-
-**Install Virtualenv using PIP**
-* $ python -m pip install virtualenv
-
-
 **Sample Facebook SDK Code**
-
 * [Sample code for Python Facebook SDK](https://github.com/pythonforfacebook/facebook-sdk/blob/20cc61dd008fa4c1ced0d4726baaeba78d0d1f05/examples/get_posts.py)
-
-
-
 
 **Editing Python Scripts**
 * Use Sublime Text editor and update syntax to Python
@@ -75,3 +59,17 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 
 * Python Tutorial: https://docs.python.org/3.5/tutorial/index.html
 * Python Docs: https://docs.python.org/3.5/index.html
+
+
+
+**Pip Setup (Does not work with Python 3.x)**
+**Install Facebook SDK using PIP**
+* Official release install the [Facebook Python SDK](http://facebook-sdk.readthedocs.org/en/latest/install.html):  **python -m pip install facebook-sdk**
+* Default installed into this directory: "C:\Python34\Lib\site-packages\facebook.py"
+
+**Install Requests using PIP**
+* $ python -m pip install requests
+
+**Install Virtualenv using PIP**
+* $ python -m pip install virtualenv
+
