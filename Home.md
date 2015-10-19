@@ -19,6 +19,10 @@
 .. _pip: http://www.pip-installer.org/
 .. _virtualenv: http://www.virtualenv.org/
 
+
+**Install Facebook SDK using Git**
+* python -m pip install -e git+https://github.com/pythonforfacebook/facebook-sdk.git#egg=facebook-sdk
+
 **Install Facebook SDK using PIP**
 * Official release install the [Facebook Python SDK](http://facebook-sdk.readthedocs.org/en/latest/install.html):  **python -m pip install facebook-sdk**
 * Default installed into this directory: "C:\Python34\Lib\site-packages\facebook.py"
