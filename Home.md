@@ -73,6 +73,8 @@ of the SDK that has been officially released.
 * >>> print (sys.version)
 * 3.5.0 (v3.5.0:374f501f4567, Sep 13 2015, 02:16:59) [MSC v.1900 32 bit (Intel)]
 
+**Facebook Graph API Explorer**
+* get a temporary token here: https://developers.facebook.com/tools/explorer/?method=GET&path=me%3Ffields%3Did%2Cname&version=v2.5
 
 <br>
 **Additional Documentation for Python**
