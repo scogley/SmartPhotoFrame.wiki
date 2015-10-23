@@ -78,3 +78,5 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 
 **Install Cygwin apt-cyg for package management**
 * https://github.com/transcode-open/apt-cyg
+* lynx -source rawgit.com/transcode-open/apt-cyg/master/apt-cyg > apt-cyg
+* install apt-cyg /bin
