@@ -45,11 +45,13 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 * python -c 'print("Hello, World!")'
 
 **Example1: Get the current version of Python that is installed:**
-* Enter the following from IDLE prompt. note that it returns v3.5 which is NOT compatible with Facebook SDK
-* >>> import sys
-* >>> print (sys.version)
-* 3.5.0 (v3.5.0:374f501f4567, Sep 13 2015, 02:16:59) [MSC v.1900 32 bit (Intel)]
-* from Bash you can do $ python --version
+* cygWin terminal you can do 
+    $ python --version
+* output looks like this: Python 3.4.2
+
+**Example2: Execute helloFacebook.py**
+* From Cygwin terminal cd to local github directory containing the script helloFacebook.py
+* ./helloFacebook.py <token>
 
 **Facebook Graph API Explorer**
 * get a temporary token here: https://developers.facebook.com/tools/explorer/?method=GET&path=me%3Ffields%3Did%2Cname&version=v2.5
