@@ -51,6 +51,8 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 
 **Example2: Execute helloFacebook.py**
 * From Cygwin terminal cd to local github directory containing the script helloFacebook.py
+* On my machine, the directory is `/cygdrive/c/Users/sean/documents/github/smartphotoframe`
+* Note that the root dir is called `cygdrive`
 * execute the script and pass your temporary facebook token as argument
 * obtain token here https://developers.facebook.com/tools/explorer
 * `./helloFacebook.py <token>`
