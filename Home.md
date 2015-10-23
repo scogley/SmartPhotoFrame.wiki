@@ -45,15 +45,15 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 * python -c 'print("Hello, World!")'
 
 **Example1: Get the current version of Python that is installed:**
-* cygWin terminal you can do 
-    $ python --version
-* output looks like this: Python 3.4.2
+* cygWin terminal you can do
+    `python --version`
+* output looks like this: `Python 3.4.2`
 
 **Example2: Execute helloFacebook.py**
 * From Cygwin terminal cd to local github directory containing the script helloFacebook.py
 * execute the script and pass your temporary facebook token as argument
 * obtain token here https://developers.facebook.com/tools/explorer
-* ./helloFacebook.py <token>
+* `./helloFacebook.py <token>`
 
 **Facebook Graph API Explorer**
 * get a temporary token here: https://developers.facebook.com/tools/explorer/?method=GET&path=me%3Ffields%3Did%2Cname&version=v2.5
@@ -72,15 +72,15 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 * Default installed into this directory: "C:\Python34\Lib\site-packages\facebook.py"
 
 **Install Requests using PIP**
-* $ python -m pip install requests
+* `python -m pip install requests`
 
 **Install Virtualenv using PIP**
-* $ python -m pip install virtualenv
+* `python -m pip install virtualenv`
 
 **Install Links2 using apt-get**
 * Note: This works on Raspbian, not sure how to do this on Cygwin yet
 
 **Install Cygwin apt-cyg for package management**
 * https://github.com/transcode-open/apt-cyg
-* lynx -source rawgit.com/transcode-open/apt-cyg/master/apt-cyg > apt-cyg
-* install apt-cyg /bin
+* `lynx -source rawgit.com/transcode-open/apt-cyg/master/apt-cyg > apt-cyg`
+* `install apt-cyg /bin`
