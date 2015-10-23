@@ -75,3 +75,6 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 
 **Install Links2 using apt-get**
 * Note: This works on Raspbian, not sure how to do this on Cygwin yet
+
+**Install Cygwin apt-cyg for package management**
+* https://github.com/transcode-open/apt-cyg
