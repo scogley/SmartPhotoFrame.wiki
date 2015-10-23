@@ -1,5 +1,5 @@
 **Milestone1**
-1. Display slideshow of Photos from user's [Facebook Graph API for User Photos](https://developers.facebook.com/docs/graph-api/reference/user/photos/#publish)
+Display slideshow of Photos from user's [Facebook Graph API for User Photos](https://developers.facebook.com/docs/graph-api/reference/user/photos/#publish)
 * Execute Facebook Graph API request and return URL to user photos **(done)**
 * Draw image to screen using fbi or links2 **(In Progress)**
 
