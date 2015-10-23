@@ -17,10 +17,14 @@ Display slideshow of Photos from user's [Facebook Graph API for User Photos](htt
 * Works with Graph API version **2.2**
 
 
+**Install Requests**
+* .. _requests: https://pypi.python.org/pypi/requests
 
-.. _requests: https://pypi.python.org/pypi/requests
-.. _pip: http://www.pip-installer.org/
-.. _virtualenv: http://www.virtualenv.org/
+**Using pip package installer for Python**
+* .. _pip: http://www.pip-installer.org/
+
+**Using virtualenv for python**
+* .. _virtualenv: http://www.virtualenv.org/
 
 **KNOWN GOOD SETUP**
 **Install Facebook SDK using Git**
