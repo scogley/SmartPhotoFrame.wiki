@@ -73,3 +73,5 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 **Install Virtualenv using PIP**
 * $ python -m pip install virtualenv
 
+**Install Links2 using apt-get**
+* Note: This works on Raspbian, not sure how to do this on Cygwin yet
