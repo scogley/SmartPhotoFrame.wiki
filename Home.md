@@ -12,7 +12,7 @@ Display slideshow of Photos from user's [Facebook Graph API for User Photos](htt
 * [Cygwin](http://cygwin.com/) gives you a Bash terminal and easy installers for OpenSSH and Curl
 
 **Facebook SDK for Python**
-* Get the latest Facebook-SDK version with Python 3.x support by cloning the repo: git clone https://github.com/pythonforfacebook/facebook-sdk.git
+* Get the latest Facebook-SDK version with Python 3.x support by cloning the repo: `git clone https://github.com/pythonforfacebook/facebook-sdk.git`
 * Install.rst states that **Python 3.4** is latest version supported.
 * Works with Graph API version **2.2**
 
