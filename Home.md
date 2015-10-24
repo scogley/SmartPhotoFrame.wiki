@@ -105,5 +105,6 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 * launch desktop GUI from console `startx`
 
 **Bash commands**
+* `shift + fn + up/down arrows` scroll up/down output
 * `cp` copy
 * `rm `delete
