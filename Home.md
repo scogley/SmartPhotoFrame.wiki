@@ -103,3 +103,7 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 * Default Raspbian will boot to Desktop. Change this by running `sudo raspi-config`
 * 3. Boot Options > B2 Console Autologin
 * launch desktop GUI from console `startx`
+
+**Bash commands**
+* `cp` copy
+* `rm `delete
