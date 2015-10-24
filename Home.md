@@ -6,7 +6,7 @@ Display slideshow of Photos from user's [Facebook Graph API for User Photos](htt
 
 
 
-**Setup Dev Environment**
+# **Setup Dev Environment**
 * [How to Set Up a Python Development Environment in Windows](http://www.davidbaumgold.com/tutorials/set-up-python-windows/)
 * [Python](https://www.python.org/ftp/python/3.4.2/python-3.4.2.amd64.msi) 3.4.2 for compatibility with Facebook SDK
 * [Cygwin](http://cygwin.com/) gives you a Bash terminal and easy installers for OpenSSH and Curl
