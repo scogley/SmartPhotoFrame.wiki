@@ -1,4 +1,4 @@
-**Milestone1**
+# **Milestone1**
 Display slideshow of Photos from user's [Facebook Graph API for User Photos](https://developers.facebook.com/docs/graph-api/reference/user/photos/#publish)
 * Execute Facebook Graph API request and return URL to user photos **(done)**
 * Draw image to screen using fbi or links2 **(In Progress)**
@@ -101,7 +101,7 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 
 
 
-**Raspberry Pi Setup**
+# ****Raspberry Pi Setup****
 * Default logon is 
   ` pi`
    `raspberry`
