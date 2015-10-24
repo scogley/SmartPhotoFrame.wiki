@@ -111,6 +111,8 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 
 **How to SSH into your Raspberry Pi**
 * [Step by Step Here](https://www.raspberrypi.org/documentation/remote-access/ssh/unix.md)
+* From pi get the IP address `hostname -I`
+* From PC `ssh pi@<IP>`
 
 **Bash commands**
 * `shift + fn + up/down arrows` scroll up/down output
