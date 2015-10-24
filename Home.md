@@ -93,3 +93,8 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 * https://github.com/transcode-open/apt-cyg
 * `lynx -source rawgit.com/transcode-open/apt-cyg/master/apt-cyg > apt-cyg`
 * `install apt-cyg /bin`
+
+
+
+**Raspberry Pi Setup**
+Default Raspbian will boot to Desktop. Change this by running `sudo raspi-config`
