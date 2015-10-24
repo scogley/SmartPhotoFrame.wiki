@@ -108,3 +108,6 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 * `shift + fn + up/down arrows` scroll up/down output
 * `cp` copy
 * `rm `delete
+* `cd` change directory
+* `sudo` run command as root
+* `apt-get` get package
