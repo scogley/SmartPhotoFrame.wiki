@@ -7,6 +7,9 @@ Display slideshow of Photos from user's [Facebook Graph API for User Photos](htt
 * Query Facebook API from js
 * Javascript based photo rendering (slideshow, touch, etc)
 * [Owl Carousel](http://www.owlcarousel.owlgraphic.com/index.html)
+* [Bootstrap](http://getbootstrap.com/javascript/#carousel)
+
+Extensability
 
 
 
