@@ -119,10 +119,13 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 * From pi get the IP address `hostname -I`
 * From PC `ssh pi@<IP>`
 
-**Install Python 3.4.2 on RasPi**
-* Easy: `apt-get install python3.4.2`
+**Install Facebook-SDK on RasPi**
+* `sudo python -m pip install facebook-sdk`
 
-Alternative
+
+
+**DRAFT**
+**Install Python 3.4.2 on RasPi**
 * `wget https://www.python.org/ftp/python/3.4.2/Python-3.4.2.tgz`
 * `tar -xzf Python-3.4.2.tgz`
 * `cd Python-3.4.2`
