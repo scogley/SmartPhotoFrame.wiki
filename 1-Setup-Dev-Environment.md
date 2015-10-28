@@ -37,6 +37,7 @@ Extensability
 * .. _pip: http://www.pip-installer.org/
 
 **Using virtualenv for python**
+*`sudo python -m pip install virtualenv`
 * .. _virtualenv: http://www.virtualenv.org/
 
 **Sample Facebook SDK Code**
