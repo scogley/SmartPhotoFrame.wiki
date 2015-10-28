@@ -131,3 +131,4 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 * `apt-get` get package
 * `ls -l` list directory and file permissions
 * `stat <filename>` get file permissions with chmod numerical values
+* `chmod` set file permissions. [See this for examples](http://www.thegeekstuff.com/2010/06/chmod-command-examples/)
