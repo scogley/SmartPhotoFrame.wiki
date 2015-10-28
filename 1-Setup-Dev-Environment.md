@@ -18,15 +18,13 @@ Extensability
 * [Python](https://www.python.org/ftp/python/3.4.2/python-3.4.2.amd64.msi) 3.4.2 for compatibility with Facebook SDK
 * [Cygwin](http://cygwin.com/) gives you a Bash terminal and easy installers for OpenSSH and Curl
 
-**Facebook SDK for Python**
-**THIS IS KNOWN GOOD SETUP FOR FACEBOOK SDK**
-**Install Facebook SDK using Git**
+**KNOWN GOOD SETUP FOR FACEBOOK SDK FOR PYTHON**
 * `CD cygdrive/c/python34/lib/site-packages`
 * `python virtualenv.py facebookenv`
-* `source facebookenv/bin/activate`  (not sure if this works)
+* `source facebookenv/bin/activate`  (not sure if this command works)
 * `python -m pip install -e git+https://github.com/pythonforfacebook/facebook-sdk.git#egg=facebook-sdk`
 
-
+**Alternative Method (needs to be validated)**
 * Get the latest Facebook-SDK version with Python 3.x support by cloning the repo: `git clone https://github.com/pythonforfacebook/facebook-sdk.git`
 * Install.rst states that **Python 3.4** is latest version supported.
 * Works with Graph API version **2.2**
