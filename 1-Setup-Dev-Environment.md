@@ -136,6 +136,14 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 **Execute helloFacebook.py**
 * `python3 ./helloFacebook.py <token>`
 
+
+**KNOWN GOOD SETUP FOR FACEBOOK SDK FOR PYTHON ON RASPBERRY PI**
+* `CD /usr/lib/python3.4/site-packages`
+* `python virtualenv.py facebookenv`
+* `source facebookenv/bin/activate`  (not sure if this command works)
+* `python -m pip install -e git+https://github.com/pythonforfacebook/facebook-sdk.git#egg=facebook-sdk`
+
+
 **DRAFT**
 **Install Python 3.4.2 on RasPi**
 * `wget https://www.python.org/ftp/python/3.4.2/Python-3.4.2.tgz`
