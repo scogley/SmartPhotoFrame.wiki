@@ -140,6 +140,7 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 **KNOWN GOOD SETUP FOR FACEBOOK SDK FOR PYTHON ON RASPBERRY PI**
 * `sudo python -m pip install -e git+https://github.com/pythonforfacebook/facebook-sdk.git#egg=facebook-sdk`
 * `sudo virtualenv facebookenv`
+* execute the script `python3 /home/pi/github/SmartPhotoFrame/helloFacebook.py`
 
 
 **DRAFT**
