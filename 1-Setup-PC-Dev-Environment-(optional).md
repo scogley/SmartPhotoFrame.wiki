@@ -1,19 +1,4 @@
-# **Milestone1**
-Display slideshow of Photos from user's [Facebook Graph API for User Photos](https://developers.facebook.com/docs/graph-api/reference/user/photos/#publish)
-* Execute Facebook Graph API request and return URL to user photos **(done)**
-* Draw image to screen using fbi or links2 **(In Progress)**
-
-**Investigate**
-* Query Facebook API from js
-* Javascript based photo rendering (slideshow, touch, etc)
-* [Owl Carousel](http://www.owlcarousel.owlgraphic.com/index.html)
-* [Bootstrap](http://getbootstrap.com/javascript/#carousel)
-
-Extensability
-
-
-
-# **Setup Dev Environment**
+# **Setup Windows PC Dev Environment**
 * [How to Set Up a Python Development Environment in Windows](http://www.davidbaumgold.com/tutorials/set-up-python-windows/)
 * [Python](https://www.python.org/ftp/python/3.4.2/python-3.4.2.amd64.msi) 3.4.2 for compatibility with Facebook SDK
 * [Cygwin](http://cygwin.com/) gives you a Bash terminal and easy installers for OpenSSH and Curl
