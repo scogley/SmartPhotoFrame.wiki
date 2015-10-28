@@ -123,7 +123,7 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 * git clone https://github.com/smc1138/SmartPhotoFrame.git
 
 **Make sure you have execute Permissions for helloFacebook.py**
-
+* `chmod u+x ./helloFacebook.py`
 
 **Install Facebook-SDK on RasPi**
 * `sudo python -m pip install facebook-sdk`
