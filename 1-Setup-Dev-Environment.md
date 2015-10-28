@@ -129,8 +129,11 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 **Install Facebook-SDK on RasPi**
 * `sudo python -m pip install facebook-sdk`
 
+**Install Python 3** [details for Raspberry Pi here](https://www.raspberrypi.org/documentation/usage/python/more.md)
+* `sudo apt-get install ipython3`
+
 **Execute helloFacebook.py**
-* `./helloFacebook.py <token>`
+* `python3 ./helloFacebook.py <token>`
 
 **DRAFT**
 **Install Python 3.4.2 on RasPi**
