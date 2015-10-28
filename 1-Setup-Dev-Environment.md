@@ -119,6 +119,9 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 * From pi get the IP address `hostname -I`
 * From PC `ssh pi@<IP>`
 
+**Use Git to clone the repo and get the latest code on RasPi**
+* git clone 
+
 **Install Facebook-SDK on RasPi**
 * `sudo python -m pip install facebook-sdk`
 
