@@ -10,3 +10,4 @@
 * `ls -l` list directory and file permissions
 * `stat <filename>` get file permissions with chmod numerical values
 * `chmod` set file permissions. [See this for examples](http://www.thegeekstuff.com/2010/06/chmod-command-examples/)
+* example: `chmod u+x ./helloFacebook.py` enables execute permission for this script.
