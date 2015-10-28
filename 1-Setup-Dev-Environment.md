@@ -124,6 +124,7 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 
 **Make sure you have execute Permissions for helloFacebook.py**
 * `chmod u+x ./helloFacebook.py`
+* note: file perms revert back to `-rw-r--r-- `when you git pull
 
 **Install Facebook-SDK on RasPi**
 * `sudo python -m pip install facebook-sdk`
