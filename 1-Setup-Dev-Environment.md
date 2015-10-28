@@ -128,7 +128,8 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 **Install Facebook-SDK on RasPi**
 * `sudo python -m pip install facebook-sdk`
 
-
+**Execute helloFacebook.py**
+* `./helloFacebook.py <token>`
 
 **DRAFT**
 **Install Python 3.4.2 on RasPi**
