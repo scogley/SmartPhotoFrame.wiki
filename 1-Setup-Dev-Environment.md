@@ -138,10 +138,7 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 
 
 **KNOWN GOOD SETUP FOR FACEBOOK SDK FOR PYTHON ON RASPBERRY PI**
-* `CD /usr/lib/python3.4/site-packages`
-* `python virtualenv.py facebookenv`
-* `source facebookenv/bin/activate`  (not sure if this command works)
-* `python -m pip install -e git+https://github.com/pythonforfacebook/facebook-sdk.git#egg=facebook-sdk`
+* `sudo python -m pip install -e git+https://github.com/pythonforfacebook/facebook-sdk.git#egg=facebook-sdk`
 
 
 **DRAFT**
