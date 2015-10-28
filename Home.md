@@ -1,5 +1,5 @@
 Welcome to the SmartPhotoFrame wiki!
-[Slack Team Site](https://magico-team.slack.com/)
+* We use [Slack Team Site](https://magico-team.slack.com/) for all collaboration on this project.
 
 # **Milestone1**
 Display slideshow of Photos from user's [Facebook Graph API for User Photos](https://developers.facebook.com/docs/graph-api/reference/user/photos/#publish)
