@@ -30,7 +30,7 @@
 * `sudo apt-get install ipython3`
 
 **Execute helloFacebook.py**
-* `python3 ./helloFacebook.py <token>`
+* (facebookenv)pi@raspberrypi ~/github/SmartPhotoFrame $ `sudo ./helloFacebook.py <token>` 
 
 
 **KNOWN GOOD SETUP FOR FACEBOOK SDK FOR PYTHON ON RASPBERRY PI**
