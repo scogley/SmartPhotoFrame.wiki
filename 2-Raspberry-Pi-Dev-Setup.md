@@ -15,6 +15,10 @@
 **Use Git to clone the repo and get the latest code on RasPi**
 * git clone https://github.com/smc1138/SmartPhotoFrame.git
 
+**Copy files from PC to RasPi**
+* scp `helloFacebook.py pi@<IP>:~/temp` this copies the file into the pi user home\temp dir
+
+
 **Make sure you have execute Permissions for helloFacebook.py**
 * `chmod u+x ./helloFacebook.py`
 * note: file perms revert back to `-rw-r--r-- `when you git pull
