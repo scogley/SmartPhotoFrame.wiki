@@ -13,7 +13,7 @@
 * From PC `ssh pi@<IP>`
 
 **Use Git to clone the repo and get the latest code on RasPi**
-* git clone https://github.com/smc1138/SmartPhotoFrame.git
+* `git clone https://github.com/smc1138/SmartPhotoFrame.git` clone the repo
 * `git checkout -b <newlocalbranchname> <origin/remotebranchname>` to checkout a new topic branch and setup to track remote
 
 **Copy files from PC to RasPi**
