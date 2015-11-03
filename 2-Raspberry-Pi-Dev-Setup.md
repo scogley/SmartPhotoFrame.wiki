@@ -14,6 +14,9 @@
 * 3. Boot Options > B2 Console Autologin
 * launch desktop GUI from console `startx`
 
+**Install Python 3** [details for Raspberry Pi here](https://www.raspberrypi.org/documentation/usage/python/more.md)
+* `sudo apt-get install ipython3`
+
 **How to SSH into your Raspberry Pi**
 * [Step by Step Here](https://www.raspberrypi.org/documentation/remote-access/ssh/unix.md)
 * From pi get the IP address `hostname -I`
@@ -26,16 +29,15 @@
 **Copy files from PC to RasPi**
 * scp `helloFacebook.py pi@<IP>:~/temp` this copies the file into the pi user home\temp dir
 
-
 **Make sure you have execute Permissions for helloFacebook.py**
 * `chmod u+x ./helloFacebook.py`
 * note: file perms revert back to `-rw-r--r-- `when you git pull
 
-**Install Python 3** [details for Raspberry Pi here](https://www.raspberrypi.org/documentation/usage/python/more.md)
-* `sudo apt-get install ipython3`
-
 **Execute helloFacebook.py**
-* (facebookenv)pi@raspberrypi ~/github/SmartPhotoFrame $ `sudo ./helloFacebook.py <token>` 
+* (facebookenv)pi@raspberrypi ~/github/SmartPhotoFrame $ `sudo python3 ./helloFacebook.py <token>` 
+
+
+
 
 
 
