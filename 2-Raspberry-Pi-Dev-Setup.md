@@ -29,6 +29,9 @@
 **Copy files from PC to RasPi**
 * scp `helloFacebook.py pi@<IP>:~/temp` this copies the file into the pi user home\temp dir
 
+**Edit text files on RasPi**
+* `sudo nano hello_world.py`
+
 **Make sure you have execute Permissions for helloFacebook.py**
 * `chmod u+x ./helloFacebook.py`
 * note: file perms revert back to `-rw-r--r-- `when you git pull
