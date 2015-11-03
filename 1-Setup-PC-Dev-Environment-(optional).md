@@ -7,7 +7,7 @@
 * `CD cygdrive/c/python34/lib/site-packages`
 * `python virtualenv.py facebookenv`
 * `source facebookenv/bin/activate`  (not sure if this command works)
-* `python -m pip install -e git+https://github.com/pythonforfacebook/facebook-sdk.git#egg=facebook-sdk`
+* `sudo python -m pip install -e git+https://github.com/pythonforfacebook/facebook-sdk.git#egg=facebook-sdk`
 
 **Alternative Method (needs to be validated)**
 * Get the latest Facebook-SDK version with Python 3.x support by cloning the repo: `git clone https://github.com/pythonforfacebook/facebook-sdk.git`
