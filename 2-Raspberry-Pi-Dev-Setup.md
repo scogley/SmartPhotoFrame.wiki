@@ -6,6 +6,7 @@
 * `source facebookenv/bin/activate`
 * `sudo ./helloFacebook.py <token>`  execute the script
 
+**Setup the Pi for First Use**
 * Default logon is 
   ` pi`
    `raspberry`
