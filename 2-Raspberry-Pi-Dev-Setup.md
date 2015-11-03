@@ -1,5 +1,11 @@
 
 # ****Raspberry Pi Setup****
+**KNOWN GOOD SETUP FOR FACEBOOK SDK FOR PYTHON ON RASPBERRY PI**
+* `sudo python -m pip install -e git+https://github.com/pythonforfacebook/facebook-sdk.git#egg=facebook-sdk`
+* `sudo virtualenv facebookenv`
+* `source facebookenv/bin/activate`
+* `sudo ./helloFacebook.py <token>`  execute the script
+
 * Default logon is 
   ` pi`
    `raspberry`
@@ -24,9 +30,6 @@
 * `chmod u+x ./helloFacebook.py`
 * note: file perms revert back to `-rw-r--r-- `when you git pull
 
-**Install Facebook-SDK on RasPi**
-* `sudo python -m pip install facebook-sdk`
-
 **Install Python 3** [details for Raspberry Pi here](https://www.raspberrypi.org/documentation/usage/python/more.md)
 * `sudo apt-get install ipython3`
 
@@ -34,11 +37,7 @@
 * (facebookenv)pi@raspberrypi ~/github/SmartPhotoFrame $ `sudo ./helloFacebook.py <token>` 
 
 
-**KNOWN GOOD SETUP FOR FACEBOOK SDK FOR PYTHON ON RASPBERRY PI**
-* `sudo python -m pip install -e git+https://github.com/pythonforfacebook/facebook-sdk.git#egg=facebook-sdk`
-* `sudo virtualenv facebookenv`
-* `source facebookenv/bin/activate`
-* `sudo ./helloFacebook.py <token>`  execute the script
+
 
 
 
