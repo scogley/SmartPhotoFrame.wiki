@@ -34,7 +34,7 @@
 * note: file perms revert back to `-rw-r--r-- `when you git pull
 
 **Execute helloFacebook.py**
-* (facebookenv)pi@raspberrypi ~/github/SmartPhotoFrame $ `sudo python3 ./helloFacebook.py <token>` 
+* (facebookenv)pi@raspberrypi ~/github/SmartPhotoFrame $ `python ./helloFacebook.py <token>` 
 
 
 
