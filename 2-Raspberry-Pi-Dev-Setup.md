@@ -28,7 +28,7 @@
 
 **Copy files from PC to RasPi**
 * scp `helloFacebook.py pi@<IP>:~/temp` this copies the file into the pi user home\temp dir
-Example:  `scp helloFacebook.py pi@192.168.1.8:~/photoframe`
+* Example:  `scp helloFacebook.py pi@192.168.1.8:~/photoframe`
 * more examples here [http://www.hypexr.org/linux_scp_help.php](http://www.hypexr.org/linux_scp_help.php)
 
 * Alternative: Use WinSCP http://sourceforge.net/projects/winscp/
