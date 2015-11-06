@@ -17,14 +17,14 @@
 **Install Python 3** [details for Raspberry Pi here](https://www.raspberrypi.org/documentation/usage/python/more.md)
 * `sudo apt-get install ipython3`
 
+**Use Git to clone the repo and get the latest code on RasPi**
+* `git clone https://github.com/smc1138/SmartPhotoFrame.git` clone the repo
+* `git checkout -b <newlocalbranchname> <origin/remotebranchname>` to checkout a new topic branch and setup to track remote
+
 **How to SSH into your Raspberry Pi**
 * [Step by Step Here](https://www.raspberrypi.org/documentation/remote-access/ssh/unix.md)
 * From pi get the IP address `hostname -I`
 * From PC `ssh pi@<IP>`
-
-**Use Git to clone the repo and get the latest code on RasPi**
-* `git clone https://github.com/smc1138/SmartPhotoFrame.git` clone the repo
-* `git checkout -b <newlocalbranchname> <origin/remotebranchname>` to checkout a new topic branch and setup to track remote
 
 **Copy files from PC to RasPi**
 * scp `helloFacebook.py pi@<IP>:~/temp` this copies the file into the pi user home\temp dir
