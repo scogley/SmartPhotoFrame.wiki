@@ -58,7 +58,7 @@
 * To end the slide show press the q key on the keyboard.
 * You can refer to the manual on the feh application by typing this into the terminal.
 
-man feh
+`man feh`
 
 * Here is the explanation of the parameters used in our reference command.
 
