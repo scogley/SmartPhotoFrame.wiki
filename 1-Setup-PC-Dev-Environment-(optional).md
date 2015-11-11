@@ -84,6 +84,8 @@ Make sure Python is in your path. For Python 3.4 you would enter the following:
 * [apt-get -y install fbi](https://github.com/notro/fbtft/wiki/Framebuffer-use)
 * [FBI Documentation](http://manpages.ubuntu.com/manpages/vivid/man1/fbi.1.html)
 
+**Install feh image viewer**
+* sudo apt-get install feh
 
 **Install Cygwin apt-cyg for package management**
 * https://github.com/transcode-open/apt-cyg
