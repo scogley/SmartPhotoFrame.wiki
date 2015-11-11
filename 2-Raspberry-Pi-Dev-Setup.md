@@ -7,6 +7,8 @@
 * `sudo ./helloFacebook.py <token>`  execute the script
 
 **Setup the Pi for First Use**
+* Download the latest version of the operating system Raspbian Debian from [raspberrypi.org](http://www.raspberrypi.org/downloads/)
+* Then write the OS onto the SD card using the techniques described here: [Windows Based Installation](https://www.raspberrypi.org/documentation/installation/installing-images/windows.md)
 * Default logon is 
   ` pi`
    `raspberry`
