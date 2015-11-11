@@ -53,7 +53,8 @@
 * `sudo apt-get install feh`
 
 *sample usage
-`feh -Y -x -q -D 5 -B black -F -Z -z -r ./`
+`feh -Y -x -q -D 5 -B black -F -Z -z -r ./` display slideshow with 5 second transition black background
+`feh -Y -x -q -D 5 -B black -F -Z -z -r http://myimgurl.jpg` display image from http
 
 * To end the slide show press the q key on the keyboard.
 * You can refer to the manual on the feh application by typing this into the terminal.
