@@ -50,7 +50,7 @@
 * [FBI Documentation](http://manpages.ubuntu.com/manpages/vivid/man1/fbi.1.html)
 
 **Install feh image viewer**
-* sudo apt-get install feh
+* `sudo apt-get install feh`
 
 *sample usage
 `feh -Y -x -q -D 5 -B black -F -Z -z -r ./`
