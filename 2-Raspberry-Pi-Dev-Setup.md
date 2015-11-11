@@ -62,15 +62,15 @@ man feh
 
 * Here is the explanation of the parameters used in our reference command.
 
-`-Z Auto Zoom`
-`-x Borderless`
-`-F Fullscreen`
-`-Y hide pointer`
-`-B image background`
-`-q quiet no error reporting`
-`-z Randomise`
-`-r Recursive search all folders in folders`
-`-D Slide delay in seconds`
+* `-Z Auto Zoom`
+* `-x Borderless`
+* `-F Fullscreen`
+* `-Y hide pointer`
+* `-B image background`
+* `-q quiet no error reporting`
+* `-z Randomise`
+* `-r Recursive search all folders in folders`
+* `-D Slide delay in seconds`
 
 
 
