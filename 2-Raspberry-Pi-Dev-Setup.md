@@ -52,6 +52,25 @@
 **Install feh image viewer**
 * sudo apt-get install feh
 
+*sample usage
+`feh -Y -x -q -D 5 -B black -F -Z -z -r ./`
+
+* To end the slide show press the q key on the keyboard.
+* You can refer to the manual on the feh application by typing this into the terminal.
+
+man feh
+
+* Here is the explanation of the parameters used in our reference command.
+
+`-Z Auto Zoom`
+`-x Borderless`
+`-F Fullscreen`
+`-Y hide pointer`
+`-B image background`
+`-q quiet no error reporting`
+`-z Randomise`
+`-r Recursive search all folders in folders`
+`-D Slide delay in seconds`
 
 
 
