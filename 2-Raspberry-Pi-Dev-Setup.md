@@ -45,8 +45,12 @@
 **Execute helloFacebook.py**
 * (facebookenv)pi@raspberrypi ~/github/SmartPhotoFrame $ `python ./helloFacebook.py <token>` 
 
+**Install Linux FrameBuffer Image Viewer**
+* [apt-get -y install fbi](https://github.com/notro/fbtft/wiki/Framebuffer-use)
+* [FBI Documentation](http://manpages.ubuntu.com/manpages/vivid/man1/fbi.1.html)
 
-
+**Install feh image viewer**
+* sudo apt-get install feh
 
 
 
